@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Snack Shack</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Student lunch-time snack club</p>
+      <h1>The Snack Shack</h1>
+      <p class="hero__text">Find what’s on sale, see the price fast, and check where to grab it before it’s gone.</p>
+    </div>
+    <a class="hero__jump" href="#menu">Jump to menu</a>
+  </header>
+
+  <main>
+    <section class="sales" aria-labelledby="sales-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Right now</p>
+          <h2 id="sales-title">Snacks on sale</h2>
+        </div>
+        <p class="section-head__note">Tap any snack for price, stock, and location.</p>
+      </div>
+
+      <div class="sales-grid" id="sales-grid"></div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Menu</p>
+          <h2 id="menu-title">All snacks</h2>
+        </div>
+        <p class="section-head__note">Clear stock status and quick details for every item.</p>
+      </div>
+
+      <div class="layout">
+        <div class="menu-list" id="menu-list" role="list"></div>
+
+        <aside class="details" aria-live="polite">
+          <p class="eyebrow">Selected item</p>
+          <div id="detail-panel" class="details__panel">
+            <p class="details__empty">Choose a snack to see the cost, stock status, and where to find it.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
